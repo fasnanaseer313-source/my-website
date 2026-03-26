@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porsche Concept | Elevated Beyond Motion</title>
+    <!-- Fonts: Inter for minimal, elegant sans-serif typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;600&family=Montserrat:ital,wght@0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Global Static Background -->
+    <div class="global-bg"></div>
+
+    <!-- Transparent Fixed Header -->
+    <header class="navbar">
+        <div class="logo">PORSCHE <span>CONCEPT</span></div>
+        <nav class="nav-links">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#performance" class="nav-link">Performance</a>
+            <a href="#gallery" class="nav-link">Gallery</a>
+            <a href="#models" class="nav-link">Models</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="#booking" class="btn btn-outline">Book Experience</a>
+        </div>
+    </header>
+
+    <!-- Main Content Wrapper -->
+    <main class="scroll-container">
+
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container hero-split">
+                <div class="hero-left stagger-up">
+                    <h1 class="hero-brand">
+                        <span class="letter">P</span><span class="letter">O</span><span class="letter">R</span><span class="letter">S</span><span class="letter">C</span><span class="letter">H</span><span class="letter">E</span>
+                    </h1>
+                </div>
+                <div class="hero-right stagger-up delay-1">
+                    <div class="hero-content glass-panel" data-speed="0.8">
+                        <h2 class="hero-title">Where Gravity Ends,<br><span class="text-gradient">Performance Begins.</span></h2>
+                        <div class="hero-ctas">
+                            <a href="#explore" class="btn btn-primary glow-effect">Explore Model</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="line"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container section-grid-stacked">
+                <div class="text-block stagger-up">
+                    <h2 class="section-title">A New Era of Aerodynamics</h2>
+                    <p class="section-text">Formed by the wind, shaped for silence. Relish in the serenity of a cabin that isolates you from the world, yet connects you viscerally to the road.</p>
+                </div>
+                <div class="video-showcase float-video" style="margin-top: 50px; z-index: 10; position: relative; background: #000; height: 16/9 aspect-ratio;">
+                    <video id="scroll-video" class="rotating-car" src="assets/aero_video.mp4" muted="muted" playsinline="true" preload="auto" loop="loop" style="width: 100%; height: 100%; object-fit: cover;"></video>
+                    <div class="video-overlay"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Performance Section -->
+        <section class="performance" id="performance">
+            <div class="container">
+                <h2 class="section-title text-center stagger-up">Defying Physics</h2>
+                <div class="stats-grid">
+                    <div class="stat-card glass-panel stagger-up delay-1">
+                        <div class="stat-value"><span class="counter" data-target="1.9">0</span>s</div>
+                        <div class="stat-label">0-100 km/h</div>
+                    </div>
+                    <div class="stat-card glass-panel stagger-up delay-2">
+                        <div class="stat-value"><span class="counter" data-target="1080">0</span></div>
+                        <div class="stat-label">Horsepower</div>
+                    </div>
+                    <div class="stat-card glass-panel stagger-up delay-3">
+                        <div class="stat-value"><span class="counter" data-target="800">0</span>km</div>
+                        <div class="stat-label">Range (WLTP)</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interior Section -->
+        <section class="interior" id="interior">
+            <div class="container section-grid">
+                <div class="glass-card float-element stagger-up hover-zoom">
+                    <img src="https://images.unsplash.com/photo-1629898086207-6ee84cbf018e?q=80&w=1000&auto=format&fit=crop" alt="Bright Minimalist Interior" class="glass-img">
+                    <div class="card-caption">Lounge Aesthetic</div>
+                </div>
+                <div class="text-block stagger-up delay-1">
+                    <h2 class="section-title">A Sanctuary of Space</h2>
+                    <p class="section-text">The cabin redefines luxury. Bathed in natural light and crafted from sustainable, soft-touch materials, it offers an environment that feels less like a machine and more like a tailored lounge moving weightlessly through space.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology Section -->
+        <section class="technology" id="technology">
+            <div class="container">
+                <div class="tech-wrapper">
+                    <div class="tech-info stagger-up">
+                        <h2 class="section-title">Zero-G Interface</h2>
+                        <p class="section-text">The interior breathes. Elements respond to your presence. A crystal-clear panoramic display wraps the cabin in soft, glowing data that appears only when needed.</p>
+                        <ul class="tech-list">
+                            <li><span class="dot"></span> Haptic Aura Integration</li>
+                            <li><span class="dot"></span> Neuro-Responsive Steering</li>
+                            <li><span class="dot"></span> Levitating Console Design</li>
+                        </ul>
+                    </div>
+                    <div class="tech-visual float-element stagger-up delay-1">
+                        <!-- Abstract placeholder for tech UI -->
+                        <div class="ui-ring ui-ring-1"></div>
+                        <div class="ui-ring ui-ring-2"></div>
+                        <div class="ui-hologram"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery" id="gallery">
+            <div class="container gallery-container">
+                <h2 class="section-title text-center stagger-up">Visual Lightness</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item hover-zoom">
+                        <img src="assets/porsche_wheel_closeup_1774123250125.png" alt="Porsche Steering Wheel Close-up">
+                    </div>
+                    <div class="gallery-item hover-zoom">
+                        <img src="assets/porsche_silver_body_1774123263504.png" alt="Silver Porsche">
+                    </div>
+                    <div class="gallery-item hover-zoom wide">
+                        <img src="assets/porsche_red_classic_1774123286133.png" alt="Porsche Tail Lights">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Models Section -->
+        <section class="models" id="models">
+            <div class="container container-wide">
+                <h2 class="section-title text-center stagger-up">The Collection</h2>
+                <p class="section-text text-center stagger-up delay-1" style="margin: 0 auto 60px auto;">Experience the variety of our iconic engineering.</p>
+                <div class="models-grid stagger-up delay-2">
+                    <div class="model-card">
+                        <img src="assets/porsche_red_classic_1774123286133.png" alt="Classic 911">
+                        <div class="model-info">Classic 911</div>
+                    </div>
+                    <div class="model-card">
+                        <img src="assets/porsche_yellow_gt3_1774123428941.png" alt="918 Spyder">
+                        <div class="model-info">918 Spyder</div>
+                    </div>
+                    <div class="model-card">
+                        <img src="assets/porsche_white_taycan_1774123339596.png" alt="Taycan">
+                        <div class="model-info">Taycan EV</div>
+                    </div>
+                    <div class="model-card">
+                        <img src="assets/porsche_silver_body_1774123263504.png" alt="911 Carrera">
+                        <div class="model-info">911 Carrera</div>
+                    </div>
+                    <div class="model-card">
+                        <img src="assets/porsche_blue_suv_1774123356052.png" alt="Cayenne">
+                        <div class="model-info">Cayenne SUV</div>
+                    </div>
+                    <div class="model-card">
+                        <img src="assets/porsche_yellow_gt3_1774123428941.png" alt="Carrera GT">
+                        <div class="model-info">Carrera GT</div>
+                    </div>
+                    <div class="model-card">
+                        <img src="assets/porsche_white_taycan_1774123339596.png" alt="Panamera">
+                        <div class="model-info">Panamera GTS</div>
+                    </div>
+                    <div class="model-card">
+                        <img src="assets/porsche_blue_suv_1774123356052.png" alt="Macan">
+                        <div class="model-info">Macan</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section class="booking" id="booking">
+            <div class="container text-center">
+                <div class="booking-card glass-panel stagger-up">
+                    <h2 class="section-title">Secure Your Allocation</h2>
+                    <p class="section-text">Join the exclusive list of visionaries.</p>
+                    <form class="elegant-form">
+                        <div class="input-group">
+                            <input type="text" placeholder="First Name" required>
+                            <input type="text" placeholder="Last Name" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full glow-effect">Submit Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-logo">PORSCHE <span>CONCEPT</span></div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Imprint</a>
+                </div>
+                <p class="footer-copy">&copy; 2026 Porsche Concept. All rights reserved. A glimpse into the future.</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Dependencies -->
+    <!-- GSAP Core & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Custom Script -->
+    <script type="module" src="main.js"></script>
+    <script>
+        // ULTIMATE SIMPLICITY: Direct Scroll-Sync for Video
+        // This script is injected directly to bypass any external library delays.
+        (function() {
+            const v = document.getElementById('scroll-video');
+            if(!v) return;
+            
+            let isMoving = false;
+            let timer;
+            
+            function sync() {
+                if (v.paused) {
+                    v.play().catch(() => {
+                        // If blocked, try again on first interaction
+                        document.addEventListener('click', () => v.play(), {once:true});
+                    });
+                }
+                clearTimeout(timer);
+                timer = setTimeout(() => {
+                    v.pause();
+                }, 150);
+            }
+            
+            window.addEventListener('scroll', sync, {passive: true});
+            window.addEventListener('wheel', sync, {passive: true});
+            window.addEventListener('touchmove', sync, {passive: true});
+        })();
+    </script>
+</body>
+</html>
